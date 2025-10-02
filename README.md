@@ -9,10 +9,11 @@ A command line tool to ask questions about "The Matrix Trilogy" movies.
 ### 1. Initial configuration
 
 1. Copy the `.env.example` file to `.env`:
+
    ```bash
    cp .env.example .env
    ```
-2. Edit `.env` with your Api Key
+2. Edit `.env` with your Gemini Api Key
 
 ### 2. Install dependencies and run the application
 
